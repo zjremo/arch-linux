@@ -170,3 +170,23 @@ nmap ]g <Plug>(coc-diagnostic-next)
 nmap [g <Plug>(coc-diagnostic-prev)
 
 autocmd VimLeave * CocStop
+
+" ====================== JavaScript / TypeScript ======================
+
+" 1. JavaScript / TypeScript 文件缩进
+augroup javascript_settings
+    autocmd!
+    autocmd FileType javascript,javascriptreact,typescript,typescriptreact,json setlocal expandtab
+    autocmd FileType javascript,javascriptreact,typescript,typescriptreact,json setlocal tabstop=4 shiftwidth=4 softtabstop=4
+augroup END
+
+" 2. JSX / TSX 文件类型识别
+autocmd BufNewFile,BufRead *.jsx setfiletype javascriptreact
+autocmd BufNewFile,BufRead *.tsx setfiletype typescriptreact
+
+" 3. JavaScript / TypeScript 格式化
+" 继续使用原来的 <leader>cf
+" coc-prettier 优先级高于 tsserver 的格式化服务
+
+" 4. JavaScript / TypeScript 常用映射
+" 原有 gd、gr、gi、K 等映射直接复用

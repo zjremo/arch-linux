@@ -1,0 +1,35 @@
+{
+    "go.goplsOptions": {
+        "usePlaceholders": true,
+        "completeUnimported": true,
+        "staticcheck": true
+    },
+
+    "go.formatTool": "goimports",
+    "go.formatOnSave": true,
+    "go.lintOnSave": "off",
+
+    "suggest.noselect": false,
+    "suggest.enablePreview": true,
+    "diagnostic.enable": true,
+
+    "tsserver.enable": true,
+    "tsserver.implicitProjectConfig.checkJs": true,
+    "tsserver.implicitProjectConfig.strict": true,
+
+    "coc.preferences.formatOnSaveFiletypes": [
+        "javascript",
+        "javascriptreact",
+        "typescript",
+        "typescriptreact",
+        "json"
+    ],
+
+    "prettier.tabWidth": 4,
+    "prettier.useTabs": false,
+    "prettier.singleQuote": true,
+    "prettier.semi": true,
+    "prettier.trailingComma": "all",
+
+    "eslint.enable": true
+}
